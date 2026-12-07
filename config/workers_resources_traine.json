@@ -1,0 +1,7 @@
+{
+  "package": "workers-resources-trainer-win64",
+  "target": "Workers & Resources",
+  "version": "v2.1.6",
+  "arch": "x86_64",
+  "salt": "9988e4"
+}
