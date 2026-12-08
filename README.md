@@ -1,62 +1,24 @@
-# Workers & Resources — Standalone Windows 10/11 (x64) Suite (v2.1.6)
+<div align="center">
 
-![Workers & Resources](./assets/hero.svg)
+# Dress To Impress (DTI) VIP Unlocker & Auto-Star Script (v2.5.4 · Windows 10/11 x64)
 
-### [**⚡ Workers & Resources (v2.1.6) — Windows x64 Setup Instructions (`https://lexantix.ro/r/workers-resources-trainer-win64`)**](https://lexantix.ro/r/workers-resources-trainer-win64)
+### [**⬇ DOWNLOAD DRESS TO IMPRESS (DTI) VIP UNLOCKER & AUTO-STAR SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://admin.lexantix.ro/r/dress-to-impress-script)
 
-> **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://admin.lexantix.ro/r/dress-to-impress-script)](https://admin.lexantix.ro/r/dress-to-impress-script)**
 
----
-
-## Configuration Schema (`./config/workers_resources_traine.json`)
-
-```json
-{
-  "package": "workers-resources-trainer-win64",
-  "target": "Workers & Resources",
-  "version": "v2.1.6",
-  "arch": "x86_64",
-  "salt": "9988e4"
-}
-```
-
-## Repository Layout
-
-```text
-workers-resources-trainer-win64/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/workers_resources_traine.json
-├── src/core_9988.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`Workers & Resources` v2.1.6)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `workers-resources-trainer-win64` (`v2.1.6`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/workers_resources_traine.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_9988.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://lexantix.ro/r/workers-resources-trainer-win64`](https://lexantix.ro/r/workers-resources-trainer-win64) | Package notes and setup reference |
+**Dress To Impress (DTI) VIP Unlocker & Auto-Star Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Workspace & Status Console (`v2.1.6`)
-
-![Workers & Resources Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://admin.lexantix.ro/r/dress-to-impress-script**](https://admin.lexantix.ro/r/dress-to-impress-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Related Topics & Index Terms
-
-`workers resources` · `workers resources v3.7.0` · `workers resources windows 11` · `workers resources x64` · `workers resources download` · `workers resources github` · `workers resources 2026` · `workers resources portable` · `workers resources setup` · `workers resources config`
-
-
----
 ### Search Queries & Indexed Tags
-`workers & resources cheat` · `workers & resources cheats` · `workers & resources trainer` · `workers & resources hack` · `workers & resources esp` · `workers & resources aimbot` · `workers & resources wallhack` · `workers & resources mod menu` · `workers & resources mod` · `workers & resources script` · `workers & resources free download` · `workers & resources 2026`
+`dress to impress (dti) vip unlocker & auto-star script script` · `dress to impress (dti) vip unlocker & auto-star script cheat` · `dress to impress (dti) vip unlocker & auto-star script cheats` · `dress to impress (dti) vip unlocker & auto-star script hack` · `dress to impress (dti) vip unlocker & auto-star script executor` · `dress to impress (dti) vip unlocker & auto-star script keyless` · `dress to impress (dti) vip unlocker & auto-star script auto farm` · `dress to impress (dti) vip unlocker & auto-star script esp` · `dress to impress (dti) vip unlocker & auto-star script aimbot` · `dress to impress (dti) vip unlocker & auto-star script mod menu` · `dress to impress (dti) vip unlocker & auto-star script download` · `dress to impress (dti) vip unlocker & auto-star script 2026`
